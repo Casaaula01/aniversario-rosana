@@ -18,7 +18,7 @@ function App() {
           className="button"
           href="https://www.google.com/maps/place/Rod.+Baldicero+Filomeno,+16603+-+Ribeir%C3%A3o+da+Ilha,+Florian%C3%B3polis+-+SC,+88064-754/@-27.7884458,-48.564059,18z/data=!4m9!1m2!2m1!1sRod.+Baldicero+Filomeno+-16603+-+Ribeir%C3%A3o+da+Ilha!3m5!1s0x95272f5e2f0cb80b:0xf1100e0cc78c31f5!8m2!3d-27.788408!4d-48.5617963!16s%2Fg%2F11v12_3xg_?entry=ttu&g_ep=EgoyMDI2MDIyNS4wIKXMDSoASAFQAw%3D%3D"
           target="_blank"
-          rel="noopener naoreferrer"
+          rel="noopener noreferrer"
         >
           📍 Ver no Google Maps
         </a>
