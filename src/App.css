@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  color: #fff;
+}
+
+.container {
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: auto;
+  backdrop-filter: blur(10px);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #fff;
+  color: #ff4e50;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #ffe6e6;
+}
+
+.secondary {
+  background: #ff4e50;
+  color: white;
+}
+
+.secondary:hover {
+  background: #ff1e2d;
+}
+
+.extra {
+  margin-top: 30px;
+}
+.secondary {
+  background: #ff4e50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.secondary:hover {
+  background: #ff1e2d;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  color: #333;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  animation: aparecer 0.3s ease;
+}
+
+.close {
+  margin-top: 20px;
+  background: #ff4e50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.close:hover {
+  background: #ff1e2d;
+}
+
+@keyframes aparecer {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
